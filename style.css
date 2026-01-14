@@ -1,0 +1,326 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#nave{
+    margin: auto;
+    width:800px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+
+ul li{
+    list-style: none;
+}
+ul li a{
+    text-decoration: none;
+    background-color: rgb(42, 136, 165);
+    color: bisque;
+    padding: 10px 45px;
+    display: block;
+}
+ul li a:hover{
+    background-color: rgb(42, 136, 165);
+}
+body{
+    background-color: white;
+}
+ul>li{
+    float: left;
+    position: relative;
+}
+ul li ul li{
+    float: none;
+}
+ul li ul{
+    display: none;
+    position: absolute;
+    min-width: 140px;
+}
+ul li:hover>ul{
+display: block;
+}
+ul li ul li{
+    position: relative;
+}
+ul li ul li ul{
+    right: -140px;
+    top:0px
+}
+header{
+    width: 1870px;
+    background-color: rgb(42, 136, 165);
+    height: 80px;
+    top: 5px;
+    left: 0px;
+    padding: 23px;
+    display: flex;
+}
+img{
+    width: 150px;
+    height: 150px;
+    margin-top: -50px;
+}
+.fon{
+    background: url(Fondo.png);
+    background-size: cover;
+    height: 100vh;
+    width: 197vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.d{
+    background: url(Fondo.png);
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: antiquewhite;
+    border: 3px solid rgb(148, 61, 61);
+
+}
+.N{
+    background-color: rgb(60, 186, 224);
+}
+.ED{
+    background-color: rgb(60, 186, 224);
+}
+.V{
+    background-color: rgb(60, 186, 224);
+}
+.R{
+    background-color: rgb(60, 186, 224);
+}
+.S{
+    background-color: rgb(60, 186, 224);
+}
+
+/*2*/
+.ima{
+  display: block;
+  margin: auto;
+  width: 450px;
+  height: 450px;
+}
+.TAB{
+    padding: 25px;
+}
+.Let{
+    text-align: justify;
+    font-size: 20px;
+    font-style: italic;
+}
+.bb{
+    text-align: center;
+}
+.bbb{
+    text-align: center;
+    font-style: italic ;
+    font-size: 15px;
+}
+
+.principal {
+    text-align: center;
+    padding: 40px;
+}
+
+.paquetes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.tarjeta {
+    background: white;
+    width: 250px;   
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    height: 400px;
+    margin-top: 80px;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 180px;        
+    object-fit: cover;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.tar {
+    background: rgb(132, 220, 255);
+    width: 250px;   
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    height: 400px;
+    margin-top: 80px;
+}
+.con{
+    display: flex;
+ gap: 80px;
+    padding: 40px;
+}
+.lef{
+    width: 35%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+.dre{
+    width: 65%;
+    text-align: justify;
+}
+td{
+    padding: 50px;
+}
+
+.body1{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+    background-color: rgb(55, 178, 216);
+}
+
+/*3*/
+main {
+    padding: 20px;
+}
+
+.los{
+    width: 180px;
+    height: 180px;
+}
+
+.franja {
+    padding: 20px;
+  background: white;
+  padding: 30px;
+  margin: 30px ;
+  margin-bottom: 10px;
+    border-radius: 5px;
+    height: 150px;
+  padding-top: 70px;
+  gap: 150px;
+}
+
+.consejo {
+  display: flex;
+  align-items: center;
+  gap: 500px;
+}
+
+
+.texto h1 {
+    text-align: center;
+  margin: 0;
+  font-style: italic;
+}
+.tes{
+    font-size: 20px;
+    font-style: italic;
+}
+
+.ll{
+    text-align: center;
+    font-size: 40px;
+    color: #000000;
+    font-style: italic;
+}
+.dd{
+    font-size: 50px;
+    font-style: italic;
+}
+.dsd{
+    font-size: 25px;
+    font-style: italic;
+}
+
+/*4*/
+
+
+.contenido-principal {
+    padding: 10px;
+}
+
+.lista-protocolos {
+    display: flex;
+  justify-content: center; 
+  gap: 30px;               
+  flex-wrap: wrap;        
+  margin-top: 40px;
+}
+
+.tarjeta1 {
+    background: white;
+    width: 250px;   
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    height: 400px;
+    margin-top: 80px;
+}
+
+.tarjeta11{
+    width: 100%;
+    height: 180px;        
+    object-fit: cover;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+/*5*/
+.seccion-equipaje {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Tarjetas */
+.tarjeta-equipaje {
+    background-color: white;
+    width: 230px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    height: 250px;
+    margin-top: 50px;
+}
+
+.tarjeta-equipaje img {
+    width: 80px;
+    margin-bottom: 10px;
+        margin-top: 15px;
+}
+
+/* Consejos */
+.bloque-consejos {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    width: 800px;
+    height: 300px;
+    align-items: center;
+
+     max-width: 700px;   
+  margin: 40px auto;  
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.lista-consejos {
+    padding-left: 20px;
+}
+.cf{
+    text-align: center;
+}
